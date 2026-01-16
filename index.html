@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarsCrud - Rent Car</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #e8e8e9;">
+
+    <div style="background-color: rgb(255, 255, 255);">
+        <nav id="nav-bar" class="d-flex align-items-center w-100 py-3">
+            <div class="text-center d-flex fw-bold fs-1 ms-4">
+                <img src="logo_car.png" width="150" alt="" onerror="this.style.display='none'">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark ms-2">CarsCrud</a>
+            </div>
+            <div class="ms-auto me-5">
+                <a href="#"><img width="50" src="Profil & Notification.png" alt="" onerror="this.style.display='none'"></a>
+            </div>
+        </nav>
+    </div>
+    
+    <br>
+
+    <div class="container-fluid" >
+        <div class="row justify-content-center" >
+            
+            <div class="col-md-5 m-3" >
+                <div class="card"  style="background-color: #54A6FF; position: relative;">
+                    <div class="card-body" style="position: absolute; z-index: 10;">
+                        <h2 class="fw-bold" style="color: white;">the best platform for car rental</h2>
+                        <p style="color: white;" >Ease of doing a car rental safely and reliably. Of course at a low price.</p>
+                        <button id="buttonLeft" class="btn text-white" style="background-color: #3563E9;">rental car</button>
+                    </div>
+                    <img src="carroDeportivo.png" alt="" style="width: 100%; height: auto;">
+                </div>
+            </div>
+            
+            <div class="col-md-5 m-3">
+                <div class="card"  style="background-color: #3563E9; position: relative;">
+                    <div class="card-body" style="position: absolute; z-index: 10;">
+                        <h2 class="fw-bold" style="color: white;">easy way to rent a car at a low price</h2>
+                        <p style="color: white;">Providing cheap car rental services and safe and comfortable facilities.</p>
+                        <button id="buttonRigth" class="btn" style="background-color: #54A6FF; color: white;">rental car</button>
+                    </div>
+                    <img src="carroNormal.png" alt="" style="width: 100%; height: auto;">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="row d-flex mt-4 justify-content-center">
+        <div id="searchDiv" class="row col-10 bg-white p-3 rounded shadow-sm">
+            <div id="searchBarDiv" class="d-flex my-auto w-100">
+                <input id="inputSearchBar" class="form-control border-0" type="text" placeholder="Buscar vehiculo">
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <div class="d-flex justify-content-end col-11 mx-auto">
+            <button type="button" class="btn btn-success fw-bold shadow" data-bs-toggle="modal" data-bs-target="#addCarModal">
+                Agregar vehículo
+            </button>
+        </div>
+    </div>
+
+    <section id="carSelection" class="d-flex justify-content-center mt-4">
+        <div id="differentCars" class="col-11">
+            <div id="pupularCarText" class="mb-3">
+                <h6 class="text-secondary fw-bold">Vehículos Disponibles</h6>
+            </div>
+            
+            <div id="containerPhotos" class="row justify-content-start"> 
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-white pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <h3 class="fw-bold text-primary">CarsCrud</h3>
+                    <p class="text-secondary mt-3 pe-5">
+                        Our vision is to provide convenience <br>
+                        and help increase your sales business.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5 class="fw-bold mb-3">About</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">How it works</a></li>
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">Featured</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5 class="fw-bold mb-3">Community</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">Events</a></li>
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5 class="fw-bold mb-3">Socials</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">Discord</a></li>
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="fw-bold mb-0">©2026 CarsCrud. All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal fade" id="addCarModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Subir Nuevo Carro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="formCar">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre del Carro</label>
+                            <input type="text" class="form-control" id="inputName" placeholder="Ej: Nissan GT-R">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Tipo</label>
+                            <select class="form-select" id="inputType">
+                                <option value="Sport">Sport</option>
+                                <option value="SUV">SUV</option>
+                                <option value="Sedan">Sedan</option>
+                                <option value="Hatchback">Hatchback</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Precio ($)</label>
+                            <input type="text" class="form-control" id="inputPrice" placeholder="Ej: 80.00">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">seleccionar la Imagen</label>
+                            <input type="file" class="form-control" id="inputImg" placeholder="Ej: card-nissan.png">
+                            <div class="form-text">El archivo debe estar en la carpeta del proyecto.</div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" id="btnSaveCar">Guardar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

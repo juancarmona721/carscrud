@@ -1,0 +1,46 @@
+a {
+    text-decoration: none;
+}
+
+#searchDiv{
+    height: 6rem;
+    border-radius: 20px;
+}
+
+#searchBarDiv{
+    height: 3rem;
+}
+
+#inputSearchBar{
+    border-color: rgba(0, 0, 0, 0.315);
+    border-width: 1px;
+    border-radius: 40px;
+}
+
+/* --- CAMBIO IMPORTANTE AQUÍ --- */
+/* En lugar de #card1, #card2... usamos una clase */
+.card-custom {
+    width: 23rem;  /* TU TAMAÑO FIJO */
+    min-height: 450px; /* Altura mínima para que se vean uniformes */
+}
+
+/* Estilos para las imágenes internas */
+.img-car-custom {
+    margin-top: 40px;
+    height: 100px;      /* Forzamos altura para alinearlas */
+    width: 100%;
+    object-fit: contain; /* Para que no se deforme la foto */
+}
+
+.img-specs-custom {
+    margin-top: 40px; /* Ajusté un poco para que no quede tan separado */
+    width: 80%;
+}
+
+.footer-card-custom {
+    margin-top: 30px;
+}
+
+#buttonLeft , #buttonRigth{
+    color: white;
+}
